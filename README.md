@@ -461,31 +461,31 @@ Awesome DAS focuses on **curated resources that are broadly useful to the DAS co
 
 ## Roadmap
 
-- Create the initial repository
+- [] Create the initial repository
 
-- Establish the resource taxonomy
+- [] Establish the resource taxonomy
 
-- Add foundational DAS resources
+- [] Add foundational DAS resources
 
-- Curate important DAS papers
+- [] Curate important DAS papers
 
-- Curate public DAS datasets
+- [] Curate public DAS datasets
 
-- Curate DAS software and libraries
+- [] Curate DAS software and libraries
 
-- Add DAS data formats and interoperability resources
+- [] Add DAS data formats and interoperability resources
 
-- Build a DAS learning path
+- [] Build a DAS learning path
 
-- Establish community contribution guidelines
+- [] Establish community contribution guidelines
 
-- Build the Awesome DAS website with Hugo
+- [] Build the Awesome DAS website with Hugo
 
-- Add search and filtering
+- [] Add search and filtering
 
-- Add resource metadata
+- [] Add resource metadata
 
-- Grow community contributions
+- [] Grow community contributions
 
 ---
 
