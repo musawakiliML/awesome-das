@@ -1,5 +1,13 @@
 # Awesome DAS
 
+<p align="center">
+  <img
+    src="./site/assets/banner.png"
+    alt="Awesome DAS — Distributed Acoustic Sensing"
+    width="100%"
+  />
+</p>
+
 [![Hugo](https://img.shields.io/badge/Hugo-FF4088?logo=hugo&logoColor=fff)](H)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](MIT)
 [![Status](https://img.shields.io/badge/status-active-success.svg)](Active)
