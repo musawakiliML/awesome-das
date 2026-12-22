@@ -16,9 +16,9 @@ A curated collection of research papers related to Distributed Acoustic Sensing.
 
 <!-- Add papers here. -->
 
-## Seismology
+## DAS Seismology
 
-<!-- Add papers here. -->
+- Lindsey et al. (2017) - [Fiber-Optic Network Observations of Earthquake Wavefields](https://doi.org/10.1002/2017GL075722) - Demonstrates the capabilities of DAS arrays for observing earthquake wavefields across different fiber deployment configurations.
 
 ## Volcanology
 
