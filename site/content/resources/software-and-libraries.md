@@ -24,6 +24,10 @@ A curated list of software, frameworks, libraries used in DAS data processing, t
 
 ## Data Management & Conversion
 
+- [h5py](https://www.h5py.org/) - Python interface for reading, writing and manipulating HDF5 files, a widely used storage format for DAS recordings.
+
+- [segyio](https://github.com/equinor/segyio) - High-performance library with Python bindings for reading and writing SEG-Y and Seismic Unix data.
+
 - [das-convert](https://git.pyrocko.org/pyrocko/das-convert) - High-throughput conversion and downsampling of DAS recordings into conventional seismological formats, including MiniSEED.
 
 - [dastools](https://git.gfz-potsdam.de/geofon/dastools) - Utilities for reading, manipulating, converting and serving DAS waveform data.
