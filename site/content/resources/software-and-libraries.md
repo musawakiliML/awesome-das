@@ -12,6 +12,16 @@ A curated list of software, frameworks, libraries used in DAS data processing, t
 
 - [DASPy](https://github.com/HMZ-03/DASPy) - Python toolbox for DAS seismology, providing signal processing, denoising, wavefield decomposition and strain-to-velocity conversion.
 
+## Complementary Seismological Tools
+
+- [ObsPy](https://github.com/obspy/obspy) - Python framework for seismic waveform processing, instrument-response correction and access to seismological data services.
+
+- [PhaseNet](https://github.com/AI4EPS/PhaseNet) - Deep neural network for automatic P- and S-wave arrival-time picking on conventional seismic waveforms.
+
+- [PyOcto](https://github.com/yetinam/pyocto) - High-throughput seismic phase association software for constructing earthquake catalogues from phase picks.
+
+- [GaMMA](https://github.com/AI4EPS/GaMMA) - Earthquake phase association method based on Bayesian Gaussian mixture modelling.
+
 ## Data Management & Conversion
 
 - [das-convert](https://git.pyrocko.org/pyrocko/das-convert) - High-throughput conversion and downsampling of DAS recordings into conventional seismological formats, including MiniSEED.
