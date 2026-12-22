@@ -6,6 +6,10 @@ Publicly accessible datasets useful for DAS research, education, benchmarking, a
 
 ---
 
+## Data Repositories & Archives
+
+- [PubDAS](https://app.globus.org/file-manager?origin_id=706e304c-5def-11ec-9b5c-f9dfb1abb183&origin_path=%2F) - Public repository of DAS datasets for geoscience research, including continuous and active-source recordings across diverse geological environments. Providing approximately 90 TB of DAS data across eight datasets covering urban environments, underground mines and the seafloor. Access via Globus. [Reference paper](https://doi.org/10.1785/0220220279).
+
 ## General DAS Datasets
 
 - [Garner Valley DAS Experiment (2013)](https://doi.org/10.15121/1261941) - DAS recordings acquired in Garner Valley, California, USA, at 1,000 Hz, including ambient noise, hammer tests, traffic, mechanical shaker and vibroseis experiments.
@@ -30,6 +34,7 @@ Publicly accessible datasets useful for DAS research, education, benchmarking, a
 ## Marine / Ocean
 
 - [Monterey Bay Photonic Seismology Dataset (2019)](https://github.com/njlindsey/Photonic-seismology-in-Monterey-Bay-Dark-fiber1DAS-illuminates-offshore-faults-and-coastal-ocean) - Submarine DAS earthquake waveforms, continuous noise recordings, strain spectrograms and cable geometry supporting research on offshore faults and ocean-generated seismic signals.
+
 > [!NOTE]
 > **Monterey Bay**: The GitHub repository provides supporting metadata and external links to the waveform data, rather than hosting all the recordings itself.
 
