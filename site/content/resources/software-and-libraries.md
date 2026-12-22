@@ -46,6 +46,10 @@ A curated list of software, frameworks, libraries used in DAS data processing, t
 
 - [DenoiseDAS](https://github.com/Denolle-Lab/Shi_etal_2023_denoiseDAS) - Deep learning-based research workflow combining DAS denoising, seismic phase picking and earthquake association.
 
+- [EQNet](https://github.com/AI4EPS/EQNet) - Deep learning framework for seismic phase picking, including PhaseNet, PhaseNet+, PhaseNet-TF and PhaseNet-DAS.
+
+- [DeepSubDAS](https://seisbench.readthedocs.io/en/stable/pages/documentation/models/das_models.html#deepsubdas) - DeepLabV3-based earthquake phase picker developed for submarine DAS recordings, with an implementation available in SeisBench.
+
 - [MLDAS](https://github.com/DAS-RCN/mldas) - Python package for analysing DAS data and training machine learning models.
 
 - [jDAS](https://github.com/martijnende/jDAS) - Self-supervised deep learning model that exploits spatial signal coherence to denoise DAS recordings.
