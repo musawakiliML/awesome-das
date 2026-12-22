@@ -17,6 +17,7 @@ Publicly accessible datasets useful for DAS research, education, benchmarking, a
 ## Geothermal
 
 - [Brady's Geothermal Field DAS Vibroseis Data (2016)](https://gdr.openei.org/submissions/849) - Active-source DAS recordings from the PoroTomo geothermal experiment in Nevada, USA, using horizontal, vertical fiber-optic arrays and a controlled 5–20 Hz vibroseis sweep. Available in SEG-Y and HDF5 formats (4.08 GB). Licensed under CC BY 4.0.
+
 - [Utah FORGE High-Resolution DAS Microseismic Data (2019)](https://doi.org/10.15121/1603679) - Silixa borehole DAS recordings acquired during geothermal well stimulation at Utah FORGE, USA, suitable for microseismic monitoring and event detection. Available in SEG-Y format through a provided download script.
 
 ## Seismology
@@ -30,6 +31,12 @@ Publicly accessible datasets useful for DAS research, education, benchmarking, a
 ## Earthquakes
 
 - [Belgium Distributed Acoustic Sensing Array Raw Data (2018)](https://doi.org/10.22002/D1.1296) - One hour of raw DAS strain measurements containing body-wave arrivals from the M8.2 Fiji deep earthquake on 19 August 2018. Available in MATLAB format (1.3 GB).
+
+- [SAFOD DAS Array (2017)](https://github.com/ariellellouch/DASDetection) - Borehole DAS earthquake recordings from the San Andreas Fault Observatory at Depth, California, USA, including event waveforms in NumPy format and an associated earthquake catalogue.
+
+- [Stanford Phase 1 Experiment (2016)](https://github.com/eileenrmartin/FiberOpticEarthquakes) - Selected earthquake recordings from a fiber-optic array deployed within telecommunications conduits beneath Stanford University, California, USA.
+
+- [Fairbanks Farmers Loop DAS Experiment](https://github.com/eileenrmartin/FiberOpticEarthquakes) - Selected earthquake waveforms from a DAS deployment in Fairbanks, Alaska, USA, including comparisons with conventional seismometer recordings.
 
 ## Marine / Ocean
 
