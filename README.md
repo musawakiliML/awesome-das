@@ -505,6 +505,8 @@ Awesome DAS builds upon the work of researchers, engineers, developers, institut
 
 If you find a resource here useful, please consider supporting the original authors and projects.
 
+- [DAS-RCN Awesome DAS](https://github.com/DAS-RCN/awesome-das) - An existing community-curated collection of DAS tools and resources that helped inform this project.
+
 ---
 
 ## License
