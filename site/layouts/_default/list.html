@@ -1,0 +1,9 @@
+{{ define "main" }}
+<div class="wrap directory">
+<h1>{{ .Title }}</h1><p>Explore the curated resource categories.</p>
+<div class="categories">
+{{ range .Site.Data.catalog.categories }}
+<a class="category" href="{{ printf "resources/%s/" .slug | relURL }}"><span class="category-count">{{ .count }} entries</span><h3>{{ .title }}</h3><span class="arrow" aria-hidden="true">→</span></a>
+{{ end }}
+</div></div>
+{{ end }}

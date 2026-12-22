@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Resources on Awesome DAS</title>
-		<link>//localhost:1313/resources/</link>
+		<link>http://localhost:1313/resources/</link>
 		<description>Recent content in Resources on Awesome DAS</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,90 +10,34 @@
 		
 		
 		
-			<atom:link href="//localhost:1313/resources/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/resources/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title></title>
-				<link>//localhost:1313/resources/applications/</link>
+				<title>Research Papers</title>
+				<link>http://localhost:1313/resources/papers/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>//localhost:1313/resources/applications/</guid>
-				<description></description>
+				<guid>http://localhost:1313/resources/papers/</guid>
+				<description>&lt;h2 id=&#34;das-seismology&#34;&gt;DAS seismology&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Lindsey et al. (2017) - &lt;a href=&#34;https://doi.org/10.1002/2017GL075722&#34;&gt;Fiber-Optic Network Observations of Earthquake Wavefields&lt;/a&gt; - Earthquake observations from DAS arrays in various deployment configurations.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;data-repositories&#34;&gt;Data repositories&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Spica et al. (2023) - &lt;a href=&#34;https://doi.org/10.1785/0220220279&#34;&gt;PubDAS: A PUBlic Distributed Acoustic Sensing Datasets Repository for Geosciences&lt;/a&gt; - Describes the archive, its datasets and access procedures.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 			<item>
-				<title></title>
-				<link>//localhost:1313/resources/books-and-courses/</link>
+				<title>Datasets</title>
+				<link>http://localhost:1313/resources/datasets/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>//localhost:1313/resources/books-and-courses/</guid>
-				<description></description>
+				<guid>http://localhost:1313/resources/datasets/</guid>
+				<description>&lt;h2 id=&#34;repositories--archives&#34;&gt;Repositories &amp;amp; archives&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://app.globus.org/file-manager?origin_id=706e304c-5def-11ec-9b5c-f9dfb1abb183&amp;amp;origin_path=%2F&#34;&gt;PubDAS&lt;/a&gt; - Public collection of DAS recordings for geoscience, accessible through Globus.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;general-das-datasets&#34;&gt;General DAS datasets&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://gdr.openei.org/submissions/614&#34;&gt;Garner Valley DAS Experiment&lt;/a&gt; - Controlled-source and ambient DAS recordings from California, USA.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;geothermal&#34;&gt;Geothermal&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://gdr.openei.org/submissions/849&#34;&gt;Brady&amp;rsquo;s Geothermal Field DAS Vibroseis Data&lt;/a&gt; - Active-source DAS observations using horizontal and vertical arrays at the PoroTomo experiment, Nevada.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://gdr.openei.org/submissions/1185&#34;&gt;Utah FORGE DAS Microseismic Data&lt;/a&gt; - Borehole DAS recordings during geothermal well stimulation.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;earthquakes&#34;&gt;Earthquakes&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://data.caltech.edu/records/2vdrb-bmr68&#34;&gt;Belgium DAS Array Raw Data&lt;/a&gt; - DAS strain measurements of arrivals from the 2018 Fiji deep earthquake.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/ariellellouch/DASDetection&#34;&gt;SAFOD DAS Array&lt;/a&gt; - Borehole earthquake waveform examples and a catalogue from the San Andreas Fault Observatory at Depth.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/eileenrmartin/FiberOpticEarthquakes&#34;&gt;Stanford Phase 1 Experiment&lt;/a&gt; - Selected event recordings from the Stanford campus fibre network.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/eileenrmartin/FiberOpticEarthquakes&#34;&gt;Fairbanks Farmers Loop&lt;/a&gt; - Selected earthquake waveforms and seismometer comparison examples from Alaska.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&amp;laquo;&amp;laquo;&amp;laquo;&amp;lt; HEAD&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title></title>
-				<link>//localhost:1313/resources/data-formats/</link>
+				<title>Software &amp; Libraries</title>
+				<link>http://localhost:1313/resources/software-and-libraries/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>//localhost:1313/resources/data-formats/</guid>
-				<description></description>
+				<guid>http://localhost:1313/resources/software-and-libraries/</guid>
+				<description>&lt;h2 id=&#34;general-purpose-das-libraries&#34;&gt;General-purpose DAS libraries&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/DASDAE/dascore&#34;&gt;DASCore&lt;/a&gt; - Tools for DAS input/output, processing and plotting.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/xdas-dev/xdas&#34;&gt;Xdas&lt;/a&gt; - Library for labelled arrays and larger-than-memory DAS processing.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/HMZ-03/DASPy&#34;&gt;DASPy&lt;/a&gt; - DAS seismology toolbox covering filtering, denoising and wavefield decomposition.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;data-management--conversion&#34;&gt;Data management &amp;amp; conversion&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://git.pyrocko.org/pyrocko/das-convert&#34;&gt;das-convert&lt;/a&gt; - Convert and downsample DAS recordings to conventional seismic formats.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://git.gfz-potsdam.de/geofon/dastools&#34;&gt;dastools&lt;/a&gt; - Read, manipulate, convert and serve DAS waveforms.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.h5py.org/&#34;&gt;h5py&lt;/a&gt; - Python interface for HDF5 data.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/equinor/segyio&#34;&gt;segyio&lt;/a&gt; - Read and write SEG-Y and Seismic Unix data.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;signal-processing&#34;&gt;Signal processing&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/Schlumberger/distpy&#34;&gt;distpy&lt;/a&gt; - Develop parallel, scalable DAS processing workflows.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/pyrocko/lightguide&#34;&gt;lightguide&lt;/a&gt; - DAS filtering, denoising and modelling integrated with Pyrocko.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;machine-learning&#34;&gt;Machine learning&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/DAS-RCN/mldas&#34;&gt;MLDAS&lt;/a&gt; - Analyse DAS data and train machine learning models.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/martijnende/jDAS&#34;&gt;jDAS&lt;/a&gt; - Self-supervised DAS denoising leveraging signal coherence.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://ai4eps.github.io/EQNet/phasenet_das/&#34;&gt;PhaseNet-DAS&lt;/a&gt; - Semi-supervised P- and S-wave picking for DAS recordings.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/mirianacorsaro/DAS-SPP&#34;&gt;DAS-SPP&lt;/a&gt; - Transformer-U-Net architecture for DAS seismic phase picking.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/Denolle-Lab/Shi_etal_2023_denoiseDAS&#34;&gt;DenoiseDAS&lt;/a&gt; - DAS denoising, phase picking and earthquake association workflow.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/AI4EPS/EQNet&#34;&gt;EQNet&lt;/a&gt; - Neural network framework including PhaseNet-DAS and related seismic picking models.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://seisbench.readthedocs.io/en/stable/pages/documentation/models/das_models.html#deepsubdas&#34;&gt;DeepSubDAS&lt;/a&gt; - Submarine DAS phase picker implemented in SeisBench.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;visualisation&#34;&gt;Visualisation&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://pyrocko.org/docs/current/apps/snuffler/tutorial.html&#34;&gt;Snuffler (Pyrocko)&lt;/a&gt; - Interactive multichannel seismic waveform browser.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;numerical-modelling&#34;&gt;Numerical modelling&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://pyrocko.org/docs/current/topics/pyrocko-gf.html&#34;&gt;Pyrocko-GF&lt;/a&gt; - Green&amp;rsquo;s function-based modelling, with synthetic DAS strain and strain-rate via Lightguide.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;complementary-seismology&#34;&gt;Complementary seismology&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/obspy/obspy&#34;&gt;ObsPy&lt;/a&gt; - Seismic waveform processing, response correction and data access.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/AI4EPS/PhaseNet&#34;&gt;PhaseNet&lt;/a&gt; - Neural network for P- and S-wave arrival picking.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/yetinam/pyocto&#34;&gt;PyOcto&lt;/a&gt; - High-throughput seismic phase association.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/AI4EPS/GaMMA&#34;&gt;GaMMA&lt;/a&gt; - Bayesian Gaussian mixture modelling for earthquake phase association.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/n1az/pyseis&#34;&gt;PySeis&lt;/a&gt; - Environmental seismology data analysis and visualisation.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/smousavi05/EQTransformer&#34;&gt;EQTransformer&lt;/a&gt; - Neural network for simultaneous earthquake detection and phase picking.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/eqcorrscan/eqcorrscan&#34;&gt;EQcorrscan&lt;/a&gt; - Template matching and cross-correlation for earthquake detection.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://code.usgs.gov/vsc/seis/tools/REDPy&#34;&gt;REDPy&lt;/a&gt; - Detect and cluster repeating earthquakes.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/seisbench/seisbench&#34;&gt;SeisBench&lt;/a&gt; - Seismic ML datasets and pretrained models, including experimental DAS support.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;volcano-monitoring&#34;&gt;Volcano monitoring&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/darren-tpk/voiss-net&#34;&gt;VOISS-Net&lt;/a&gt; - CNN-based classification of volcanic seismic and infrasound spectrograms.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/zhong-yy/volpick&#34;&gt;VolPick&lt;/a&gt; - Phase picking for volcano-tectonic and long-period earthquakes.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;software-ecosystems&#34;&gt;Software ecosystems&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://dasdae.org/&#34;&gt;DASDAE&lt;/a&gt; - Interoperable Python tools for DAS research.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 			<item>
-				<title></title>
-				<link>//localhost:1313/resources/datasets/</link>
+				<title>Machine Learning</title>
+				<link>http://localhost:1313/resources/machine-learning/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>//localhost:1313/resources/datasets/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title></title>
-				<link>//localhost:1313/resources/fundamentals/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>//localhost:1313/resources/fundamentals/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title></title>
-				<link>//localhost:1313/resources/machine-learning/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>//localhost:1313/resources/machine-learning/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title></title>
-				<link>//localhost:1313/resources/miscelleneous/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>//localhost:1313/resources/miscelleneous/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title></title>
-				<link>//localhost:1313/resources/organizations-and-commuties/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>//localhost:1313/resources/organizations-and-commuties/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title></title>
-				<link>//localhost:1313/resources/papers/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>//localhost:1313/resources/papers/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title></title>
-				<link>//localhost:1313/resources/seismology/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>//localhost:1313/resources/seismology/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title></title>
-				<link>//localhost:1313/resources/software-and-libraries/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>//localhost:1313/resources/software-and-libraries/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title></title>
-				<link>//localhost:1313/resources/volcanology/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>//localhost:1313/resources/volcanology/</guid>
-				<description></description>
+				<guid>http://localhost:1313/resources/machine-learning/</guid>
+				<description>&lt;h2 id=&#34;state-space-models&#34;&gt;State space models&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://doi.org/10.1016/j.jappgeo.2026.106562&#34;&gt;SeisMamba&lt;/a&gt; - Selective state space research architecture for DAS denoising and exploratory phase picking. Public implementation not verified.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;transformers--self-supervised-learning&#34;&gt;Transformers &amp;amp; self-supervised learning&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://doi.org/10.1007/s44267-025-00085-y&#34;&gt;DASFormer&lt;/a&gt; - Self-supervised pretraining for learning spatial and temporal correlations in DAS recordings. Public implementation not verified.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 	</channel>
 </rss>

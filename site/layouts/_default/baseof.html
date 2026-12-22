@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode | default "en" }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{ .Site.Params.description }}">
+<title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ .Site.Title }}</title>
+<link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+<script src="{{ "js/search.js" | relURL }}" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="{{ "/" | relURL }}"><span class="mark" aria-hidden="true">≋</span> Awesome DAS</a>
+<nav aria-label="Main navigation">
+<a href="{{ "resources/" | relURL }}">Resources</a>
+<a href="{{ .Site.Params.github }}/blob/main/CONTRIBUTING.md">Contribute <span aria-hidden="true">↗</span></a>
+<a class="github" href="{{ .Site.Params.github }}">GitHub <span aria-hidden="true">↗</span></a>
+</nav>
+</div></header>
+<main id="main">{{ block "main" . }}{{ end }}</main>
+<footer class="footer"><div class="wrap foot"><span>Awesome DAS · Community-curated, open source.</span><a href="{{ .Site.Params.github }}">View project on GitHub ↗</a></div></footer>
+</body>
+</html>
