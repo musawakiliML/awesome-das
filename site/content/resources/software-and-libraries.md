@@ -74,6 +74,12 @@ A curated list of software, frameworks, libraries used in DAS data processing, t
 
 - [Snuffler (Pyrocko)](https://pyrocko.org/docs/current/apps/snuffler/tutorial.html) - Interactive seismic waveform browser supporting multichannel data exploration and waterfall visualisation.
 
+## Volcano Monitoring
+
+- [VOISS-Net](https://github.com/darren-tpk/voiss-net) - Convolutional neural networks for near-real-time detection and classification of volcanic seismic and infrasound signals using spectrograms.
+
+- [VolPick](https://github.com/zhong-yy/volpick) - Deep learning phase-picking models designed for volcano-tectonic and long-period earthquakes, with pretrained weights available through SeisBench.
+
 ## Numerical Modelling
 
 - [Pyrocko-GF](https://pyrocko.org/docs/current/topics/pyrocko-gf.html) - Green's function-based geophysical forward modelling framework supporting synthetic DAS strain and strain-rate calculations through Lightguide.
