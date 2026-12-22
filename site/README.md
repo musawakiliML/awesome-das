@@ -67,4 +67,3 @@ The static output is `site/public/`. Never commit the generated files.
 - The site uses Hugo templates and plain CSS/JS.
 - Public list entries link to external sources; no data are hosted here.
 - Credits: acknowledge https://github.com/DAS-RCN/awesome-das in your project's README.
-
