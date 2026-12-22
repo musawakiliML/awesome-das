@@ -19,7 +19,7 @@ python3 site/sync.py
 hugo server --source site
 ```
 
-Open http://localhost:1313/. Edit Markdown in root `resources/` and rerun `python3 site/sync.py` to refresh the preview. If no root resources directory exists, the sync script uses the bundled examples. Once your real resources directory exists, those examples are ignored.
+Open <http://localhost:1313/>. Edit Markdown in root `resources/` and rerun `python3 site/sync.py` to refresh the preview. If no root resources directory exists, the sync script uses the bundled examples. Once your real resources directory exists, those examples are ignored.
 
 The script indexes one-line Markdown bullets containing an HTTP(S) link, optionally preceded by author/year. Categories without indexed entries are hidden. Keep entries concise and on one line. The category pages preserve the original Markdown sections.
 
@@ -31,7 +31,7 @@ The script indexes one-line Markdown bullets containing an HTTP(S) link, optiona
 4. Commit the new files and push to `main` (or update the workflow branch to match yours).
 5. Check Actions → Deploy Awesome DAS. The deployment job reports the live URL.
 
-With a project repository, the address will normally be https://YOUR-USERNAME.github.io/awesome-das/. GitHub Pages provides the correct base URL to the workflow automatically.
+With a project repository, the address will normally be <https://YOUR-USERNAME.github.io/awesome-das/>. GitHub Pages provides the correct base URL to the workflow automatically.
 
 ## Build
 
@@ -48,4 +48,4 @@ The static output is `site/public/`. Never commit the generated files.
 - Keep the example files only for standalone previews, or remove them after adopting the real resources.
 - The site uses Hugo templates and plain CSS/JS.
 - Public list entries link to external sources; no data are hosted here.
-- Credits: acknowledge https://github.com/DAS-RCN/awesome-das in your project's README.
+- Credits: acknowledge <https://github.com/DAS-RCN/awesome-das> in your project's README.
