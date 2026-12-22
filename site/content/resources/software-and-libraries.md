@@ -4,6 +4,14 @@ A curated list of software, frameworks, libraries used in DAS data processing, t
 
 ---
 
+## General-Purpose DAS Libraries
+
+- [DASCore](https://github.com/DASDAE/dascore) - Python library for reading, processing and visualising DAS data across multiple file formats.
+
+- [Xdas](https://github.com/xdas-dev/xdas) - Python framework for managing and processing large DAS datasets using labelled multidimensional arrays and larger-than-memory computations.
+
+- [DASPy](https://github.com/HMZ-03/DASPy) - Python toolbox for DAS seismology, providing signal processing, denoising, wavefield decomposition and strain-to-velocity conversion.
+
 ## Data Management & Conversion
 
 - [das-convert](https://git.pyrocko.org/pyrocko/das-convert) - High-throughput conversion and downsampling of DAS recordings into conventional seismological formats, including MiniSEED.
