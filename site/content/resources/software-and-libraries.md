@@ -53,3 +53,7 @@ A curated list of software, frameworks, libraries used in DAS data processing, t
 ## Numerical Modelling
 
 - [Pyrocko-GF](https://pyrocko.org/docs/current/topics/pyrocko-gf.html) - Green's function-based geophysical forward modelling framework supporting synthetic DAS strain and strain-rate calculations through Lightguide.
+
+## Software Ecosystems
+
+- [DASDAE](https://dasdae.org/) - Distributed Acoustic Sensing Data Analysis Ecosystem providing interoperable Python libraries for DAS processing, data access and visualisation.
