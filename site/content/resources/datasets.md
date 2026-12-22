@@ -45,6 +45,8 @@ Publicly accessible datasets useful for DAS research, education, benchmarking, a
 
 - [Monterey Bay Photonic Seismology Dataset (2019)](https://github.com/njlindsey/Photonic-seismology-in-Monterey-Bay-Dark-fiber1DAS-illuminates-offshore-faults-and-coastal-ocean) - Submarine DAS earthquake waveforms, continuous noise recordings, strain spectrograms and cable geometry supporting research on offshore faults and ocean-generated seismic signals.
 
+- [DeepSubDAS Dataset](https://zenodo.org/records/16014744) - Submarine DAS earthquake recordings with seismic phase annotations for developing and evaluating machine learning phase-picking models.
+
 > [!NOTE]
 > **Monterey Bay**: The GitHub repository provides supporting metadata and external links to the waveform data, rather than hosting all the recordings itself.
 
