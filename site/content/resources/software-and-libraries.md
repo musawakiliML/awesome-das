@@ -22,6 +22,22 @@ A curated list of software, frameworks, libraries used in DAS data processing, t
 
 - [GaMMA](https://github.com/AI4EPS/GaMMA) - Earthquake phase association method based on Bayesian Gaussian mixture modelling.
 
+### Seismic Data Analysis
+
+- [PySeis](https://github.com/n1az/pyseis) - Python package for environmental seismology, providing seismic data preparation, processing, analysis and visualisation tools.
+
+### Earthquake Detection & Association
+
+- [EQTransformer](https://github.com/smousavi05/EQTransformer) - Attention-based deep learning model for simultaneous earthquake detection, P- and S-wave picking and uncertainty estimation.
+
+- [EQcorrscan](https://github.com/eqcorrscan/eqcorrscan) - Python toolkit for earthquake detection and analysis using template matching, subspace detection and waveform cross-correlation.
+
+- [REDPy](https://code.usgs.gov/vsc/seis/tools/REDPy) - Automated detection and clustering of repeating earthquakes from continuous seismic recordings using waveform similarity.
+
+### Machine Learning Frameworks
+
+- [SeisBench](https://github.com/seisbench/seisbench) - Python framework providing unified access to seismic benchmark datasets, pretrained models and machine learning workflows, including experimental DAS support.
+
 ## Data Management & Conversion
 
 - [h5py](https://www.h5py.org/) - Python interface for reading, writing and manipulating HDF5 files, a widely used storage format for DAS recordings.
