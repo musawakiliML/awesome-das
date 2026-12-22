@@ -38,6 +38,9 @@ Publicly accessible datasets useful for DAS research, education, benchmarking, a
 
 - [Fairbanks Farmers Loop DAS Experiment](https://github.com/eileenrmartin/FiberOpticEarthquakes) - Selected earthquake waveforms from a DAS deployment in Fairbanks, Alaska, USA, including comparisons with conventional seismometer recordings.
 
+> [!NOTE]
+> **Stanford and Fairbanks**: Both deployments are documented in Lindsey et al. (2017) and share a repository containing data and scripts for reproducing the paper's figures, rather than complete continuous recordings.
+
 ## Marine / Ocean
 
 - [Monterey Bay Photonic Seismology Dataset (2019)](https://github.com/njlindsey/Photonic-seismology-in-Monterey-Bay-Dark-fiber1DAS-illuminates-offshore-faults-and-coastal-ocean) - Submarine DAS earthquake waveforms, continuous noise recordings, strain spectrograms and cable geometry supporting research on offshore faults and ocean-generated seismic signals.
