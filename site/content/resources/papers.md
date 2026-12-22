@@ -35,3 +35,7 @@ A curated collection of research papers related to Distributed Acoustic Sensing.
 ## Applications
 
 <!-- Add papers here. -->
+
+## Data Repository & Archive
+
+- Spica et al. (2023) - [PubDAS: A PUBlic Distributed Acoustic Sensing Datasets Repository for Geosciences](https://doi.org/10.1785/0220220279) - Introduces a large-scale public DAS data repository and describes its datasets, metadata and access procedures.
