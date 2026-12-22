@@ -1,0 +1,14 @@
+baseURL = 'https://example.org/'
+languageCode = 'en'
+title = 'Awesome DAS'
+disableKinds = ['taxonomy', 'term']
+enableRobotsTXT = true
+
+[params]
+  description = 'A curated collection of resources for Distributed Acoustic Sensing.'
+  github = 'https://github.com/musawakiliML/awesome-das'
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+theme = 'hugo-theme-relearn'

@@ -1,0 +1,11 @@
+{{ define "main" }}
+<div class="wrap content-layout">
+<aside><nav class="side" aria-label="Resource categories"><a href="{{ "resources/" | relURL }}">All resources</a>{{ $current := .RelPermalink }}{{ range .Site.Data.catalog.categories }}{{ $url := printf "resources/%s/" .slug | relURL }}<a href="{{ $url }}" {{ if eq $url $current }}aria-current="page"{{ end }}>{{ .title }} <small>{{ .count }}</small></a>{{ end }}</nav></aside>
+<article class="prose">
+<a class="breadcrumb" href="{{ "resources/" | relURL }}">Resources /</a>
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+<p class="edit"><a href="{{ .Site.Params.github }}/blob/main/resources/{{ .File.LogicalName }}">View or suggest an edit on GitHub ↗</a></p>
+</article>
+</div>
+{{ end }}

@@ -2,36 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>//localhost:1313/</loc>
+    <loc>http://localhost:1313/resources/papers/</loc>
   </url><url>
-    <loc>//localhost:1313/resources/applications/</loc>
+    <loc>http://localhost:1313/resources/datasets/</loc>
   </url><url>
-    <loc>//localhost:1313/resources/books-and-courses/</loc>
+    <loc>http://localhost:1313/resources/software-and-libraries/</loc>
   </url><url>
-    <loc>//localhost:1313/resources/data-formats/</loc>
+    <loc>http://localhost:1313/resources/machine-learning/</loc>
   </url><url>
-    <loc>//localhost:1313/resources/datasets/</loc>
+    <loc>http://localhost:1313/</loc>
   </url><url>
-    <loc>//localhost:1313/resources/fundamentals/</loc>
+    <loc>http://localhost:1313/resources-copy/</loc>
   </url><url>
-    <loc>//localhost:1313/resources/machine-learning/</loc>
-  </url><url>
-    <loc>//localhost:1313/resources/miscelleneous/</loc>
-  </url><url>
-    <loc>//localhost:1313/resources/organizations-and-commuties/</loc>
-  </url><url>
-    <loc>//localhost:1313/resources/papers/</loc>
-  </url><url>
-    <loc>//localhost:1313/resources/seismology/</loc>
-  </url><url>
-    <loc>//localhost:1313/resources/software-and-libraries/</loc>
-  </url><url>
-    <loc>//localhost:1313/resources/volcanology/</loc>
-  </url><url>
-    <loc>//localhost:1313/categories/</loc>
-  </url><url>
-    <loc>//localhost:1313/resources/</loc>
-  </url><url>
-    <loc>//localhost:1313/tags/</loc>
+    <loc>http://localhost:1313/resources/</loc>
   </url>
 </urlset>
