@@ -4,6 +4,24 @@ A curated list of software, frameworks, libraries used in DAS data processing, t
 
 ---
 
+## General-Purpose DAS Libraries
+
+- [DASCore](https://github.com/DASDAE/dascore) - Python library for reading, processing and visualising DAS data across multiple file formats.
+
+- [Xdas](https://github.com/xdas-dev/xdas) - Python framework for managing and processing large DAS datasets using labelled multidimensional arrays and larger-than-memory computations.
+
+- [DASPy](https://github.com/HMZ-03/DASPy) - Python toolbox for DAS seismology, providing signal processing, denoising, wavefield decomposition and strain-to-velocity conversion.
+
+## Complementary Seismological Tools
+
+- [ObsPy](https://github.com/obspy/obspy) - Python framework for seismic waveform processing, instrument-response correction and access to seismological data services.
+
+- [PhaseNet](https://github.com/AI4EPS/PhaseNet) - Deep neural network for automatic P- and S-wave arrival-time picking on conventional seismic waveforms.
+
+- [PyOcto](https://github.com/yetinam/pyocto) - High-throughput seismic phase association software for constructing earthquake catalogues from phase picks.
+
+- [GaMMA](https://github.com/AI4EPS/GaMMA) - Earthquake phase association method based on Bayesian Gaussian mixture modelling.
+
 ## Data Management & Conversion
 
 - [das-convert](https://git.pyrocko.org/pyrocko/das-convert) - High-throughput conversion and downsampling of DAS recordings into conventional seismological formats, including MiniSEED.
@@ -18,6 +36,12 @@ A curated list of software, frameworks, libraries used in DAS data processing, t
 
 ## Machine Learning & Deep Learning
 
+- [PhaseNet-DAS](https://ai4eps.github.io/EQNet/phasenet_das/) - Deep learning model trained through semi-supervised learning for picking P- and S-wave arrivals from DAS recordings.
+
+- [DAS-SPP](https://github.com/mirianacorsaro/DAS-SPP) - Transformer-U-Net model for seismic phase picking on DAS data, combining local spatial features with long-range dependencies.
+
+- [DenoiseDAS](https://github.com/Denolle-Lab/Shi_etal_2023_denoiseDAS) - Deep learning-based research workflow combining DAS denoising, seismic phase picking and earthquake association.
+
 - [MLDAS](https://github.com/DAS-RCN/mldas) - Python package for analysing DAS data and training machine learning models.
 
 - [jDAS](https://github.com/martijnende/jDAS) - Self-supervised deep learning model that exploits spatial signal coherence to denoise DAS recordings.
@@ -29,3 +53,7 @@ A curated list of software, frameworks, libraries used in DAS data processing, t
 ## Numerical Modelling
 
 - [Pyrocko-GF](https://pyrocko.org/docs/current/topics/pyrocko-gf.html) - Green's function-based geophysical forward modelling framework supporting synthetic DAS strain and strain-rate calculations through Lightguide.
+
+## Software Ecosystems
+
+- [DASDAE](https://dasdae.org/) - Distributed Acoustic Sensing Data Analysis Ecosystem providing interoperable Python libraries for DAS processing, data access and visualisation.
